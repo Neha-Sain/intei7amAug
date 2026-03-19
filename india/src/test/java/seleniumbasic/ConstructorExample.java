@@ -6,6 +6,7 @@ public class ConstructorExample {
 
 
     public  ConstructorExample() {
+
         a = 5;
     }
 
@@ -19,6 +20,7 @@ public class ConstructorExample {
     }
 
     public static void main(String[] args) {
+        ConstructorExample m = new ConstructorExample();
         ConstructorExample h = new ConstructorExample(b ="abcdfgh");
         System.out.println(a);
         System.out.println(b);

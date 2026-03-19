@@ -7,6 +7,7 @@ public class Classone {
         System.out.println(a);
     }
     public void m2(){
+
         System.out.println(a);
     }
 public static void m3() {
