@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
 @CucumberOptions(
         features = {"src/test/resources/testdesign"},
         glue = {"stepdefinations"},
-        tags = "@Wiki"
+        tags = "@sc01"
 )
 public class Runner {
 }

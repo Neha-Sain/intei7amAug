@@ -7,13 +7,19 @@ import io.cucumber.java.en.When;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import utility.BaseCode;
 
 public class SalesForceSteps {
     WebDriver driver;
+    public SalesForceSteps(){
+        BaseCode BS = new BaseCode();
+        BS.getWebDriver();
+
+    }
     @Given("User navigates to salesforce login page")
     public void salesforcelogin(){
-        driver = new ChromeDriver();
-driver.get("https://login.salesforce.com/?locale=ca");
+       // driver = new ChromeDriver();
+//driver.get("https://login.salesforce.com/?locale=ca");
     }
 
     @When("User enters the username{string} and Password{string}")

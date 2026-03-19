@@ -11,6 +11,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import utility.BaseCode;
 //import utility.BaseCode;
 
 import java.io.IOException;
@@ -18,15 +19,16 @@ import java.time.Duration;
 
 public class AmazonHomePageSteps {
     WebDriver driver;
-    public AmazonHomePageSteps() throws IOException {
-        //BaseCode baseCode = new BaseCode();
-       // driver = baseCode.getwebdriver();
-    }
+public AmazonHomePageSteps(){
+    BaseCode BC = new BaseCode();
+    driver =  BC.getWebDriver();
+}
 
     @Given("user navigates to amazon home page")
     public void homepage(){
-        driver= new ChromeDriver();
-       driver.get("https://www.amazon.in/?&tag=googinhydr1-21&ref=pd_sl_29i26llojo_e&adgrpid=176445329508&hvpone=&hvptwo=&hvadid=714840681044&hvpos=&hvnetw=g&hvrand=5626982662392605097&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=9303682&hvlocphy=1002216&hvtargid=kwd-381707589077&hydadcr=18660_2389251&mcid=d2ba3744e6be3e1192da9e3ea1288f42&gad_source=1");
+
+       // driver= new ChromeDriver();
+     //  driver.get("https://www.amazon.in/?&tag=googinhydr1-21&ref=pd_sl_29i26llojo_e&adgrpid=176445329508&hvpone=&hvptwo=&hvadid=714840681044&hvpos=&hvnetw=g&hvrand=5626982662392605097&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=9303682&hvlocphy=1002216&hvtargid=kwd-381707589077&hydadcr=18660_2389251&mcid=d2ba3744e6be3e1192da9e3ea1288f42&gad_source=1");
 
     }
     @And("User click the search button")
@@ -72,7 +74,7 @@ public class AmazonHomePageSteps {
 
     @Given("user navigates to baby wish list page")
     public void userNavigatesToBabyWishListPage() {
-        WebElement Accountelement = driver.findElement(By.xpath("//span [@id='nav-link-accountList-nav-line-1']"));
+        WebElement Accountelement = driver.findElement(By.xpath("//span[@id= 'nav-link-accountList-nav-line-1']"));
         Actions a = new Actions(driver);
         a.clickAndHold(Accountelement).build().perform();
         driver.findElement(By.xpath("//span [text()='Baby Wishlist']")).click();
